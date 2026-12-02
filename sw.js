@@ -1,4 +1,4 @@
-const VERSION='v8.1', CACHE='europa-'+VERSION+'-'+self.registration.scope;
+const VERSION='v9', CACHE='europa-'+VERSION+'-'+self.registration.scope;
 const FILES=['index.html','data.js','gn-data.js','gn.js','climate.js','final.js','manifest.webmanifest','icon.png','sw.js','version.json'];
 const url=f=>new URL(f,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);try{const responses=await Promise.all(FILES.map(f=>fetch(url(f),{cache:'reload'})));if(responses.some(r=>!r.ok))throw Error('Incomplete release');if((await responses[9].clone().json()).version!==VERSION)throw Error('Version mismatch');if(!(await responses[0].clone().text()).includes('data-release="'+VERSION+'"'))throw Error('HTML mismatch');await Promise.all(FILES.map((f,i)=>c.put(url(f),responses[i])));await self.skipWaiting()}catch(err){await caches.delete(CACHE);throw err}})()));
