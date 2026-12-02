@@ -1,8 +1,4 @@
-Europa-Lerntrainer V5 – GN Klima & Vegetation
-
-Alle neun Dateien direkt ins bisherige GitHub-Repository hochladen, Commit changes. Nach Veröffentlichung online neu öffnen; Kopf zeigt V5. Vorher Lernstand exportieren. Speicherschlüssel europa-trainer-v1 unverändert. Offline-Status abwarten, dann im Flugmodus erneut öffnen.
-
-Quellen: Europa GN.pdf, Arbeitsblätter PDF S. 1 und 3; ergänzend Unterrichtsübersicht S. 5. Pflanzenanpassungen fachlich erläutert. Klimakarte zeigt neun Beispielorte nach Unterrichtskarte, keine Klimazonengrenzen. Natural Earth 1:10 Mio. Version 5.1.1 (2022), gemeinfrei; damalige De-facto-Grenzen, keine amtliche Grenzkarte. https://www.naturalearthdata.com/about/terms-of-use/
-V4-Reliefkarte weiterhin nur Orientierungspunkte. Flaggen weiterhin Emoji. Keine Schulbuchbilder im öffentlichen Paket.
-
-Prüfung: Node Syntax climate.js, gn.js, sw.js; Chromium DOM-Test 390x844 mit eingebetteten Dateien, simuliertem localStorage: Lernübersicht, Klimaquiz, Lernkarten, Kartenquiz, Kartenlösung, Statistik, 31 neue Statistikschlüssel, keine Laufzeitfehler in diesen Testfällen. Echter Service Worker, Offline-Neustart, Import/Export-Dialoge und iOS-Touch nicht geprüft. Klimadiagramme folgen in V6.
+Europa-Lerntrainer V7 – GN
+Alle Dateien aus dem ZIP in das bestehende GitHub-Repository (Hauptverzeichnis) hochladen, Commit changes. Vorher Lernstand in Statistik exportieren. Settings > Pages: main / (root). Nach Veröffentlichung online öffnen und auf V7 im Kopf achten. Auf iPhone in Safari Teilen > Zum Home-Bildschirm. App über Symbol öffnen, Offline-Bestätigung abwarten, Flugmodus testen. Speicherschlüssel europa-trainer-v1 unverändert.
+Neue Module: Klimadiagramme (acht Begriffe, Ablesen, Freitext mit Musterlösung), 24-Punkte-Prüfung mit je sechs Fragen je Thema, erweiterte Schwächenübersicht und Statistik. Klimadiagramme sind fiktive Übungsdaten. Freitext und Kartenarbeit werden separat geübt, nicht automatisch in der Prüfung bewertet.
+Kartengrundlage: Natural Earth 5.1.1, 1:10 Mio., gemeinfrei; De-facto-Grenzen des Datensatzes. Physische Orientierungspunkte und Klimabeispielorte aus V5 sind keine Relief- bzw. Klimazonenflächen. Flaggen sind weiterhin Emoji. Unterrichtsgrundlage: hochgeladene PDF Europa GN, besonders S. 1, 3, 4 und Schulbuch S. 12–15. Keine Schulbuchbilder im Paket.
