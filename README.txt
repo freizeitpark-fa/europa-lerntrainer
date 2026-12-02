@@ -1,8 +1,8 @@
-Europa-Lerntrainer V4 – GN
+Europa-Lerntrainer V5 – GN Klima & Vegetation
 
-Alle Dateien dieses Ordners direkt ins bestehende Europa-GitHub-Repository hochladen (index.html im Hauptverzeichnis), Commit changes. Settings > Pages: main / (root). Nach Veröffentlichung online öffnen und neu laden; die neue Version muss im Kopf V4 anzeigen. Auf iPhone Safari > Teilen > Zum Home-Bildschirm. Offline erst nach Statusbestätigung testen, App schließen und im Flugmodus erneut öffnen. Vor Update Lernstand in Statistik als JSON exportieren. Speicherschlüssel europa-trainer-v1 unverändert; neue GN-Ergebnisse im gleichen Export.
+Alle neun Dateien direkt ins bisherige GitHub-Repository hochladen, Commit changes. Nach Veröffentlichung online neu öffnen; Kopf zeigt V5. Vorher Lernstand exportieren. Speicherschlüssel europa-trainer-v1 unverändert. Offline-Status abwarten, dann im Flugmodus erneut öffnen.
 
-Quellen: Europa GN.pdf, Schulbuch S. 12–15 (PDF S. 6–9). Natural Earth 1:10 Mio. Version 5.1.1 (2022), gemeinfrei; De-facto-Grenzen, keine amtliche Grenzkarte. https://www.naturalearthdata.com/about/terms-of-use/
-Geografische Lernkarte: repräsentative, näherungsweise Koordinaten, keine Gewässerlinien oder Reliefhöhen. Kein Ersatz für die physische Schulbuchkarte. Keine Schulbuchbilder im öffentlichen Paket. Klimazonen und Klimadiagramme folgen als separate Erweiterung.
+Quellen: Europa GN.pdf, Arbeitsblätter PDF S. 1 und 3; ergänzend Unterrichtsübersicht S. 5. Pflanzenanpassungen fachlich erläutert. Klimakarte zeigt neun Beispielorte nach Unterrichtskarte, keine Klimazonengrenzen. Natural Earth 1:10 Mio. Version 5.1.1 (2022), gemeinfrei; damalige De-facto-Grenzen, keine amtliche Grenzkarte. https://www.naturalearthdata.com/about/terms-of-use/
+V4-Reliefkarte weiterhin nur Orientierungspunkte. Flaggen weiterhin Emoji. Keine Schulbuchbilder im öffentlichen Paket.
 
-Prüfung: JavaScript-Syntax; Chromium-DOM-Test mit eingebetteten Dateien und simuliertem localStorage: 48er-Pool, Teilraumquiz/Karte, Großlandschaften-Quiz, Gebirge-Punkte, Länderkarte 48 Flächen, Statistik. Keine JS-Laufzeitfehler in diesen Testfällen. Regulärer HTTP-Browsertest durch Umgebung blockiert, Service Worker und tatsächliche Offline-Speicherung, Import/Export-Dialoge sowie iOS-Touch noch nicht praktisch verifiziert.
+Prüfung: Node Syntax climate.js, gn.js, sw.js; Chromium DOM-Test 390x844 mit eingebetteten Dateien, simuliertem localStorage: Lernübersicht, Klimaquiz, Lernkarten, Kartenquiz, Kartenlösung, Statistik, 31 neue Statistikschlüssel, keine Laufzeitfehler in diesen Testfällen. Echter Service Worker, Offline-Neustart, Import/Export-Dialoge und iOS-Touch nicht geprüft. Klimadiagramme folgen in V6.
